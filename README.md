@@ -3,7 +3,7 @@
 
 A full-stack application for detecting and analyzing vehicles in aerial/satellite imagery using advanced YOLO models and AI-powered intelligence summaries.
 
-![SENTINEL Application Screenshot](.image.png)
+![SENTINEL Application Screenshot](image.png)
 
 ## 🌟 Overview
 
